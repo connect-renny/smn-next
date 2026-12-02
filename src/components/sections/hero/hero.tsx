@@ -9,7 +9,6 @@ import { Lines } from "@/components/ui/lines";
 
 import { HeroIntro } from "./hero-intro";
 import { HeroMedia } from "./hero-media";
-import { HeroPlayButton } from "./hero-play-button";
 
 type HeroProps = { locale: Locale; dict: Dictionary };
 
@@ -41,7 +40,6 @@ export function Hero({ locale, dict }: HeroProps) {
                 </span>
               ))}
             </h1>
-            <HeroPlayButton label={t.playVideo} />
           </div>
         </div>
 

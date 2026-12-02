@@ -55,32 +55,6 @@
     }
   }
 
-  /* ─── Orange play disc with a soft pulse ─────────────────────────────────── */
-  .play-circle {
-    position: relative;
-    display: grid;
-    flex: 0 0 auto;
-    place-items: center;
-    width: clamp(40px, 2.4vw, 46px);
-    aspect-ratio: 1;
-    border-radius: 50%;
-    background: var(--color-orange);
-    transition: transform 0.3s ease-out;
-
-    &::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border: 1px solid var(--color-orange);
-      border-radius: 50%;
-      animation: var(--animate-pulse-ring);
-    }
-
-    :where(a, button):hover > & {
-      transform: scale(1.08);
-    }
-  }
-
   /* ─── Scroll cue: long arrow sliding into an orange disc ─────────────────── */
   /* Pinned to the left in both languages (Arabic keeps the English placement). */
   .scroll-cue {
@@ -415,7 +389,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .play-circle::after,
   .scroll-cue::after,
   .scroll-cue-track img,
   .preloader-stage::before,
